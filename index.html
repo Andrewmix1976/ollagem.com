@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Ollagem: block puzzle</title>
+
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A block puzzle with faceted stones for phones and tablets. Three modes, works offline."><meta name="theme-color" content="#121212">
+<meta property="og:title" content="Ollagem"><meta property="og:description" content="A block puzzle with faceted stones for phones and tablets."><meta property="og:image" content="https://ollagem.com/img/share.jpg"><meta property="og:url" content="https://ollagem.com/"><meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png"><link rel="stylesheet" href="site.css"></head>
+<body>
+<header id="top"><a class="logo" href="#start" data-l="Наверх" aria-label="Back to top"><img src="img/logo-0.webp" width="48" height="48" alt="" class=on><img src="img/logo-1.webp" width="48" height="48" alt=""><img src="img/logo-2.webp" width="48" height="48" alt=""><img src="img/logo-3.webp" width="48" height="48" alt=""></a>
+<nav><a href="#classic" data-t="Классика">Classic</a><a href="#arcade" data-t="Аркада">Arcade</a><a href="#bomb" data-t="Бомба">Bomb</a></nav>
+<div class="langs"><button id="lang" aria-haspopup="true" aria-expanded="false" aria-controls="list"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.8a8.2 8.2 0 1 0 0 16.4 8.2 8.2 0 0 0 0-16.4zM4.2 12h15.6M12 3.8c-4.4 4.6-4.4 11.8 0 16.4M12 3.8c4.4 4.6 4.4 11.8 0 16.4"/></svg><span id="now">English</span><svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.7l6.8 6.8 6.8-6.8"/></svg></button>
+<div id="list" hidden><button data-lang="en" lang="en">English</button><button data-lang="uk" lang="uk">Українська</button><button data-lang="ru" lang="ru">Русский</button></div></div></header>
+<main>
+<div class="hero" id="start">
+ <div id="stones" aria-hidden="true"></div>
+ <h1 style="font-size:inherit"><button id="word" aria-label="Ollagem"><img src="img/word.webp" width="1944" height="1080" alt="Ollagem"></button></h1>
+ <canvas id="rain" aria-hidden="true"></canvas>
+ <div class="say"><p data-t="Головоломка с гранёными камнями&#10;для телефона и планшета">A puzzle of faceted stones&#10;for phones and tablets</p><p class="soon" data-t="Скоро в Google Play">Coming soon to Google Play</p></div>
+</div>
+<section class="mode" id="classic"><div class="wrap"><canvas class="pic" data-m="classic" role="img" data-l="Классика"></canvas><div>
+ <img class="ic" src="img/classic.webp" alt=""><h2 data-t="Классика">Classic</h2>
+ <p data-t="Фигуры падают, вы собираете линии. Всем управляет одно кольцо под большим пальцем. Больше всего очков дают четыре линии сразу.">Pieces fall and you fill the lines. One ring under your thumb controls it all. Four lines at once score the most.</p>
+ <p data-t="В режиме эксперта поле крупнее, а подсказка только одна: следующая фигура.">In Expert mode the board is larger, and you see only one piece ahead.</p></div></div></section>
+<section class="mode" id="arcade"><div class="wrap"><canvas class="pic" data-m="arcade" role="img" data-l="Аркада"></canvas><div>
+ <img class="ic" src="img/arcade.webp" alt=""><h2 data-t="Аркада">Arcade</h2>
+ <p data-t="Ничего не падает, и торопиться некуда. Ставьте фигуры на поле 10 × 10, закрывайте ряды и столбцы. Чем дольше серия, тем больше очков.">Nothing falls and nothing hurries you. Place pieces on a 10 × 10 board and close rows and columns. The longer your streak, the higher the score.</p></div></div></section>
+<section class="mode" id="bomb"><div class="wrap"><canvas class="pic" data-m="bomb" role="img" data-l="Бомба"></canvas><div>
+ <img class="ic" src="img/bomb.webp" alt=""><h2 data-t="Бомба">Bomb</h2>
+ <p data-t="На поле лежит бомба, и ходы на её таймере тают. Проведите через неё полную линию, пока там не ноль. Фигуры в лотке можно поворачивать.">There is a bomb on the board, and the moves on its timer run out. Fill a line through it before it reaches zero. You can turn the pieces in the tray.</p></div></div></section>
+<div class="both"><div class="wrap"><h2 data-t="На телефоне и на планшете">On your phone and tablet</h2>
+ <p data-t="У планшета своя раскладка: поле больше, кнопки под большими пальцами. Игра работает без интернета и сама сохраняет незаконченную партию в каждом режиме.">The tablet has its own layout, with a larger board and the buttons under your thumbs. The game works offline and keeps your unfinished game in every mode.</p>
+ <div class="scr"><img id="tablet" src="img/tablet-en.webp" width="1400" height="1008" loading="lazy" data-l="Классика" alt="Classic"><img class="ph" id="phone" src="img/phone-en.webp" width="560" height="1212" loading="lazy" data-l="Бомба" alt="Bomb"></div></div></div>
+</main>
+<footer><div class="wrap"><a href="mailto:game@ollagem.com">game@ollagem.com</a><a id="privacy" href="privacy.html" data-t="Политика конфиденциальности">Privacy policy</a><span>© 2026 Ollagem</span></div></footer>
+<a id="up" href="#start" data-l="Наверх" aria-label="Back to top"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5.6M5.8 11.6L12 5.4l6.2 6.2"/></svg></a>
+<div id="howto" hidden><div id="hw-tabs"></div><canvas id="hw-pic"></canvas><b id="hw-name"></b><b id="hw-text"></b><b id="hw-dots"></b><button id="hw-go"></button></div>
+<script>
+// howto.js and i18n.js are the files of the game itself: here is the little they expect around them
+const calm = matchMedia('(prefers-reduced-motion:reduce)'), num = n => String(n).replace(/\B(?=(\d{3})+$)/g, lang === 'en' ? ',' : '\u00a0');
+const store = (k, v) => { try { if (v === undefined) return JSON.parse(localStorage.getItem('ollagem-' + k)); localStorage.setItem('ollagem-' + k, JSON.stringify(v)); } catch (e) { return null; } };
+const App = {mode: 'phone', px: 1, add(name, s) { this[name] = s; }, go() {}};
+</script>
+<script src="js/i18n.js"></script><script src="js/howto.js"></script><script src="js/site.js"></script>
+</body></html>
