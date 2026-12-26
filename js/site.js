@@ -79,3 +79,6 @@ const still = () => { for (const p of pics) if (!seen.has(p) || calm.matches) sh
 fit(); addEventListener('resize', () => { fit(); still(); }); for (const p of pics) eye.observe(p);
 addEventListener('load', () => { still(); setTimeout(still, 500); });
 }
+
+// Firefox drags pictures whatever the styles say
+addEventListener('dragstart', e => { if (e.target.closest && e.target.closest('img, canvas, svg')) e.preventDefault(); });

@@ -45,3 +45,7 @@ footer{background:var(--surface);padding:44px 0}footer .wrap{display:flex;flex-w
 @media (min-width:761px) and (max-width:1400px){footer .wrap{padding-right:92px}}
 @media (max-width:760px){.say p:first-child{font-size:min(19px,4.7vw);white-space:pre;display:flex;justify-content:center}}
 @media (max-width:380px){header{padding:0 8px;gap:4px}header nav{gap:0}header nav a{padding:0 8px;font-size:14px}#lang{width:44px}}
+
+/* pictures are decoration: no blue selection, no ghost when dragged. Texts and the mail address stay selectable */
+img,svg,canvas,#stones,#word,header,#up{-webkit-user-select:none;user-select:none}img{-webkit-user-drag:none}
+#word,#stones,.logo,.hero canvas{-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
